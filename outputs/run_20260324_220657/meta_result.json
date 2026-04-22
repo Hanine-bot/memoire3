@@ -1,0 +1,22 @@
+{
+  "k": 9,
+  "excluded": 1,
+  "mixed_type_excluded": 0,
+  "effect_type": "MD/WMD",
+  "effect_metric": "md",
+  "model": "Random-effects (DerSimonian-Laird)",
+  "model_requested": "auto",
+  "is_random": true,
+  "q_stat": 129.2614906408804,
+  "tau2": 0.12943285496828402,
+  "i2": 93.8109950919366,
+  "heterogeneity_p_value": 0.0,
+  "z_score": 3.6100984616952547,
+  "p_value": 0.000306080794578164,
+  "pooled_effect": 0.4811190075418042,
+  "low": 0.21990916388033271,
+  "high": 0.7423288512032757,
+  "mean": 0.4811190075418042,
+  "null_effect": 0.0,
+  "xscale": "linear"
+}

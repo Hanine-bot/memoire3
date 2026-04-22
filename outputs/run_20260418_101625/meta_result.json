@@ -1,0 +1,22 @@
+{
+  "k": 1,
+  "excluded": 0,
+  "mixed_type_excluded": 0,
+  "effect_type": "MD/WMD",
+  "effect_metric": "md",
+  "model": "Fixed-effect (single study)",
+  "model_requested": "auto",
+  "is_random": false,
+  "q_stat": 0.0,
+  "tau2": 0.0,
+  "i2": 0.0,
+  "heterogeneity_p_value": 1.0,
+  "z_score": 6.949090909090909,
+  "p_value": 3.676475898282e-12,
+  "pooled_effect": 78.0,
+  "low": 56.0,
+  "high": 100.0,
+  "mean": 78.0,
+  "null_effect": 0.0,
+  "xscale": "linear"
+}

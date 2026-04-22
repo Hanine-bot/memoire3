@@ -1,0 +1,7 @@
+{
+  "input_records": 300,
+  "after_basic_cleaning": 300,
+  "included": 10,
+  "uncertain": 290,
+  "excluded": 0
+}

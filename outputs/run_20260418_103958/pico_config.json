@@ -1,0 +1,32 @@
+{
+  "target_pico": {
+    "population": [
+      "adults with heart failure",
+      "chronic heart failure"
+    ],
+    "intervention": [
+      "beta blocker therapy",
+      "carvedilol",
+      "bisoprolol"
+    ],
+    "comparison": [
+      "placebo",
+      "standard care",
+      "usual care"
+    ],
+    "outcome": [
+      "mortality",
+      "hospitalization",
+      "survival",
+      "ejection fraction"
+    ]
+  },
+  "weights": {
+    "population": 0.4,
+    "intervention": 0.25,
+    "comparison": 0.0,
+    "outcome": 0.35
+  },
+  "include_threshold": 0.3,
+  "uncertain_threshold": 0.15
+}

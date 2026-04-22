@@ -1,0 +1,23 @@
+{
+  "target_pico": {
+    "population": [
+      "heart failure",
+      "adult"
+    ],
+    "intervention": [
+      "treatment"
+    ],
+    "comparison": [],
+    "outcome": [
+      "survival"
+    ]
+  },
+  "weights": {
+    "population": 0.4,
+    "intervention": 0.25,
+    "comparison": 0.0,
+    "outcome": 0.35
+  },
+  "include_threshold": 0.3,
+  "uncertain_threshold": 0.15
+}

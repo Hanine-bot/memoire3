@@ -1,0 +1,16 @@
+{
+  "target_pico": {
+    "population": ["type 2 diabetes", "adults"],
+    "intervention": ["metformin"],
+    "comparison": ["placebo", "standard care"],
+    "outcome": ["hba1c", "glycemic control"]
+  },
+  "weights": {
+    "population": 0.4,
+    "intervention": 0.3,
+    "comparison": 0.1,
+    "outcome": 0.2
+  },
+  "include_threshold": 0.65,
+  "uncertain_threshold": 0.4
+}
